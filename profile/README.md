@@ -1,6 +1,9 @@
 <p align="center">
   <a href="https://cyanea.bio">
-    <img src="https://raw.githubusercontent.com/cyanea-bio/.github/main/profile/banner.png" alt="Cyanea: the system of record for computational biology. Versioned, reproducible, provenance-tracked notebooks. Open source." width="100%">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+      <img alt="Cyanea: the system of record for computational biology" src="assets/banner-light.png" width="100%">
+    </picture>
   </a>
 </p>
 
@@ -13,7 +16,13 @@
   <a href="https://app.cyanea.bio">Open the app</a>
 </p>
 
----
+<table align="center">
+  <tr>
+    <td><a href="https://github.com/cyanea-bio/cyanea"><img src="assets/tile-platform.png" alt="The platform: notebooks, datasets and protocols, versioned and traceable" width="260"></a></td>
+    <td><a href="https://github.com/cyanea-bio/labs"><img src="assets/tile-labs.png" alt="The Rust crates: sequences, alignment, omics and more" width="260"></a></td>
+    <td><a href="https://cyanea.bio/learn"><img src="assets/tile-learn.png" alt="Learn biology: lessons and simulations that run in your browser" width="260"></a></td>
+  </tr>
+</table>
 
 ### The system of record for computational biology
 
@@ -23,6 +32,10 @@ Cyanea keeps notebooks, datasets and protocols versioned, provenance-tracked and
 - **Trace.** Every output has a lineage you can follow.
 - **Review.** Cell-level diffs between versions, so a changed parameter is visible before it reaches a paper.
 - **Federate.** Self-host an instance next to sensitive data and share the method, not the files.
+
+<p align="center">
+  <a href="https://cyanea.bio"><img src="assets/site.png" alt="The Cyanea website, with a notebook cell and the datasets and code it came from" width="720"></a>
+</p>
 
 Cyanea is open source and in public alpha. [See what's live today.](https://cyanea.bio/status)
 
